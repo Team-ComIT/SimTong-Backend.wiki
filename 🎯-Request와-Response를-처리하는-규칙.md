@@ -21,6 +21,16 @@
 
 ### 3. Response를 생성할 때 let을 잘 사용하자
 
+
+* 동작의 순서를 나타낼 때 let 사용
+```kotlin
+return data.map(Data::Id)
+    .let { 
+        data1 = it,
+        data2 = data2
+    }
+```
+
 * Response의 인자가 한 개일 때 메서드참조 이용
 ```kotlin
 return data.let { Response(it.data1) }
@@ -28,13 +38,5 @@ return data.let { Response(it.data1) }
                 ↓
 
 return data.let(::Response)
-```
-
-* Response의 인자가 여러 개일 때 기본 생성자
-```kotlin
-return Response(
-    data1 = data1,
-    data2 = data2
-)
 ```
 
