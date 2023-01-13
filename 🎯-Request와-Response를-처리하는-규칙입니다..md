@@ -1,6 +1,3 @@
-
-## 🎯 Request와 Response를 처리하는 규칙입니다.
-
 ### 1. 모든 Request 객체는 Data 객체와 toData 함수를 만든다.
 
 * WebAdapter는 Request의 인자를 알 필요가 없어진다.
