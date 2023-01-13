@@ -24,7 +24,8 @@
 
 * 동작의 순서를 나타낼 때 let 사용
 ```kotlin
-return data.map(Data::Id)
+return data
+    .map(Data::Id)
     .let { 
         data1 = it,
         data2 = data2
