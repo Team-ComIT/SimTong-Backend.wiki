@@ -1,10 +1,10 @@
-### 1. 모든 Request 객체는 Data 객체와 toData 함수를 만든다.
+### 1. 모든 Request 객체는 Data 객체와 toData() 함수를 만든다.
 
 * WebAdapter는 Request의 인자를 알 필요가 없어진다.
 
 ---
 
-### 2. 모든 인자를 객체로 묶으지 않아도 된다.
+### 2. 모든 인자를 객체로 묶지 않아도 된다.
 
 * Java에서는 Builder 패턴을 사용하기 위해 객체로 넘겼었지만 Kotlin은 함수 인자를 매핑 가능하다.
 그러므로 execute 함수 자체가 객체가 되는 것이다.
