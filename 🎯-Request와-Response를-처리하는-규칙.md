@@ -29,18 +29,8 @@ return data.let { Response(it.data1) }
 
 return data.let(::Response)
 ```
- 
-* Response 필요 데이터 종류가 한 종류일 땐 let 사용
-```kotlin
-return data.let {
-    Response(
-        data1 = it.data1,
-        data2 = it.data2
-    )
-}
-```
 
-* Response 필요 데이터 종류가 여러 종류일 땐 let 사용 X
+* Response의 인자가 여러 개일 때 기본 생성자
 ```kotlin
 return Response(
     data1 = data1,
