@@ -1,3 +1,9 @@
+#### Request는 Presentation 계층, Data, Response는 Application 계층에 만든다.
+
+* Response를 Presenatation 계층에서 만들기 위해 도메인 모델을 반환한다면, Presentation 계층에서 도메인 모델의 메소드를 호출하거나 상태를 변경할 수 있다.
+* 도메인 모델은 Presentation 에서 불필요한 정보와 속성이 노출되어 보안 문제가 발생할 수 있다.
+* 도메인 모델과의 결합이 강하게 연결되어 버리기 때문에 Response를 Application 계층에서 만들어야 한다.
+
 ### 1. 모든 Request 객체는 Data 객체와 toData() 함수를 만든다.
 
 * WebAdapter는 Request의 인자를 알 필요가 없어진다.
