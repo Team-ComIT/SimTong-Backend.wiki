@@ -27,8 +27,10 @@
 return data
     .map(Data::Id)
     .let { 
-        data1 = it,
-        data2 = data2
+        Response(
+            data1 = it,
+            data2 = data2
+        )
     }
 ```
 
